@@ -111,6 +111,9 @@ Released 2026-11-09
 - A command's short help no longer stops at an abbreviation such as `vs.` or `e.g.`
   inside the first sentence. A period ends the sentence only when it closes the text
   or the next word does not start in lowercase. {pr}`3865`
+- With `show_envvar=True` and `auto_envvar_prefix`, missing-option and
+  invalid-value error messages include the derived environment variable,
+  matching the help text. {issue}`3914`
 - With `show_envvar=True`, an option's error message now prints all variables of an
   `envvar` sequence instead of the `repr` of the sequence. {pr}`3884`
 - An empty `envvar`, such as `[]` or `""`, shows the same help and error message as
